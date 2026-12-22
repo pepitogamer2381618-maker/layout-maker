@@ -1,0 +1,12 @@
+{
+    "geode": "v5.11.2",
+    "gd": {
+        "android": "2.2081"
+    },
+    "id": "radik569.layoutmaker",
+    "name": "LayoutMaker",
+    "version": "v1.0.0",
+    "developer": "radik569",
+    "description": "LayoutMaker for Geometry Dash (Android64).",
+    "tags": ["utility"]
+}
