@@ -20,4 +20,4 @@ jobs:
         with:
           target: Android64
           combine: true
-          sdk: latest
+          sdk: given
