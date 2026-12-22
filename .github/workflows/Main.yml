@@ -1,0 +1,19 @@
+name: Build LayoutMaker
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+      - main
+
+jobs:
+  android64:
+    name: Build Android64
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Geode mod
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: Android64
+          combine: true
